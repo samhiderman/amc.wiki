@@ -5,6 +5,10 @@ compiled by [@samhiderman](https://twitter.com/samhiderman)
 
 ![BREAKING NEWS](https://smcorridornews.com/wp-content/uploads/2019/02/Breaking-News-Red-1000x597.jpg "Breaking News")
 ## Columbia University - Graduate School of Journalism
+
+###  BUSINESS, INVESTIGATIVE JOURNALIST, AND ART JOURNALISTS CLUSTER
+# [@BGrueskin](https://twitter.com/BGrueskin) [@winnieokelley](https://twitter.com/winnieokelley) [@dbenk](https://twitter.com/dbenk) [@kenbrown12](https://twitter.com/kenbrown12) [@nushinrashidian](https://twitter.com/nushinrashidian) [@SteveCollNY](https://twitter.com/SteveCollNY) [@sheilacoronel](https://twitter.com/sheilacoronel) [@gianninasegnini](https://twitter.com/gianninasegnini) [@dajiri](https://twitter.com/dajiri) [@Kim_Barker](https://twitter.com/Kim_Barker) [@waltbogdanich Pulitzer 3x](https://twitter.com/waltbogdanich) [@JustinElliott Pro Publica](https://twitter.com/JustinElliott) [@RobertFaturechi](https://twitter.com/RobertFaturechi) [@S_Fitzpatrick](https://twitter.com/s_fitzpatrick) [@egabler](https://twitter.com/egabler) [@lilahass](https://twitter.com/lilahass) [@adielkaplan](https://twitter.com/adielkaplan) [@laforgia_](https://twitter.com/laforgia_) [@ultracasual](https://twitter.com/ultracasual) [@essayolumhense](https://twitter.com/essayolumhense) [@charlesornstein](https://twitter.com/charlesornstein) [@mrochele](https://twitter.com/mrochele) [@debsontag](https://twitter.com/debsontag) [@cdweaver](https://twitter.com/cdweaver) [@jelani9](https://twitter.com/jelani9) [@SamuelGFreedman](https://twitter.com/SamuelGFreedman) [@davidhajdu_](http://twitter.com/davidhajdu_) [@SolomonAlisa](http://twitter.com/SolomonAlisa) [@Gregatao podcasts](https://twitter.com/Gregatao)
+
 ------------------------------------------------------
 | University Name | Website | Telephone | Location | Twitter |
 | --- | --- | --- | --- | --- | 
@@ -66,6 +70,7 @@ Film. Music. Visual Art. Design. Literature. Subcultures. Criticism.
 | David Hajdu | [dh2145@columbia.edu](mailto:dh2145@columbia.edu) |  212-854-0340 | Art & Culture, Arts Criticism | [@davidhajdu_](http://twitter.com/davidhajdu_) | [Read Bio](https://journalism.columbia.edu/faculty/david-hajdu) | 
 | Alisa Solomon | [as646@columbia.edu](mailto:as646@columbia.edu) | 212-854-1996 | Arts & Culture, Ethics, Social Issues | [@SolomonAlisa](http://twitter.com/SolomonAlisa) | [Read Bio](https://journalism.columbia.edu/faculty/alisa-solomon) | 
 | Gisele Regatao | [gr2581@columbia.edu](mailto:gr2581@columbia.edu) | na | Arts & Culture | [@Gregatao](https://twitter.com/Gregatao) podcasts | [Read Bio](https://journalism.columbia.edu/faculty/gisele-regatao) |
+
 
 
 **TO DO - ONGOING**
